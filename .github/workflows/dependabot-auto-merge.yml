@@ -8,7 +8,7 @@ on:
 permissions:
   contents: write
   actions: read
-  pull-requests: read
+  pull-requests: write
 
 concurrency:
   group: dependabot-auto-merge-${{ github.event.workflow_run.head_sha }}
